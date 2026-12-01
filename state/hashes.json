@@ -1,236 +1,236 @@
 {
   "https://www.3close.de/": {
-    "hash": "ea37bed39da074996e4c60c5fcc167f94cb31889650581200d88bd73aed72653",
-    "last_changed": "2026-11-26T16:37:20+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "6b480d8cda885d7600582c0031e56c50858188a5ec9778a2cd69e43311977e8d",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/11/18/some-browsers-render-different/": {
-    "hash": "1daa21cf46148182fa749c7b7e79c4c78321bf3ae2171a655c1ca1ad9662f74b",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "e136ff5268580f420a513856ace5c4314b53138ff5bda541ca0c29f4e69e8318",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/11/23/aspect-ratio-media-query/": {
-    "hash": "ccddb89344a1084462f7f9d4ff38da283b039024bd7f9c027ec79fa5bdb3fcb8",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "ac8acd350910afe2bd80d353e9c73e04df5839ff0c1e23086502528bff8c722d",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/11/26/make-footer-lines-static-in-wordpress/": {
-    "hash": "70f063c372c48e36b1430adb369220c0dbe2d26111fdecb0b8bb79fef39cb11d",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "647a8411cbc827cd4911773014a8d9bc1753bfb4e2a596e5cee1884420461295",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/11/26/screen-orientation-reloaded/": {
-    "hash": "e83ec2ba6ed11aa4bb5d6bd9d2bb740605f61d393580948ca3656d86736ef479",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "6d8c35d366603d01ae849ede9358de210c973b1084a52e56ef9f914c179187bc",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/12/04/adding-a-gradient-as-background-in-wordpress/": {
-    "hash": "b8080b51dc87bb10d7f56e52f9e006515d9fd431ab6401da7ccc9b119e510269",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "6a7c23bab514bae92f8ecba77ea35c7f221a430bd504f35c4843d4cb46540d07",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/12/05/losing-focus/": {
-    "hash": "8589703253e9ae809a8eb2b66dac191ea9fa4f39ab9596f326b651c6ef47a019",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "0854178fe2107407ba4ab80c2d0d74e245f457b8a0b6b856a12f9596766ed175",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2023/12/19/merry-christmas-everybody/": {
-    "hash": "a77da05bfecf7270541fa564e85568b229de4e826ec7ac574fdf2dd429515b20",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "ffb59babd14f0a4c1fd930311f8f8379ffaa716fd4096f7e678be34140cf694d",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/01/24/light-and-dark-vs-black-and-white/": {
-    "hash": "0952fe28fe7d6d409a8a931107a3ab32f67447e83ce9db2d49e9296bbb544757",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "d57d2c0869d0c0a7294726c142cd6c45b8420f3f4940c62d844d1e321f3635d1",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/02/25/release-note/": {
-    "hash": "558a8c9770c1edfb00f0b281b458119d7a6e2ad726a06aaff586a12548868ac9",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "a7c4f8c05d3d507cb99a7ce2901d28badcfb999956b6c7c5fdd29acc4b0201ed",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/06/08/bulk-edit-calendar-events/": {
-    "hash": "ed727546eb9126f19a55ec3717a18afdb9ecb7ffca0cb5a11a412dfbf8d5816b",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "a29f90f6627e353941b2fdca73e5188c2897ded68bbb72f3fdd63d55036b533e",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/08/25/obsolescence-childish/": {
-    "hash": "1086f683855074214b3ae26c10fc29b249fff0cefed03c0e36ae8f0ff6918eb2",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "5ca0587fefca19f7547ad017621eb8accc3bec35cf92aa1d3e09dae586b07a7e",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/10/05/just-like-a-rolling-stone/": {
-    "hash": "9bbc1e74dec739fa76d275bcc8101b25d653c7c05af9495545916359fe339708",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "54477814ab9262a0d52550751b725571e0b598c569047db032a96b2fd64c5552",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2024/11/12/with-love/": {
-    "hash": "b449d3c6bcfaed6ab6e97e3bf53dff491df4fd63fd17decfeab5eaf3b1c3f19e",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "09f50149dda9d2e43f641030a511c13335e851fea11e71c898ff6b6090dea1b4",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2025/03/30/marking-clicked-links-as-visited/": {
-    "hash": "190a7988b84ddd5e5286188d700e02c9d4059e07e8879c4fa01257c6c5101436",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "09ca17d5e0bfbb38f6169cc6aabd9b00f3c3a6ee88672c6a7829fa378535d8e4",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2025/08/02/online-dispute/": {
-    "hash": "3c8644fa65b6556d32565491b7e41ba139c34178e3f2ac5d794f28bf549d95fe",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "3ffd3abb53d7347c6e191a555008cb569aac455d899b620c2e6234318dfacbd0",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2025/09/27/every-language-has-an-image/": {
-    "hash": "95e5f7724890ec6f39e37e4fcb4933be1f5381a6173f2d7adfe1d88bd0e08a91",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "95d7ab553640a35e50cfd8865dead51320212a131a6a8e56204302713b4f99c2",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2026/01/31/a-fresh-start-into-2026-small-utilities-with-a-big-impact/": {
-    "hash": "9814d37bf0ded3bbc5780ab39f8d6abdf6e3cfb8192db485a400f237b9dffa93",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "6a27a8e5a0bb5e82d5d86dea2a434dd313665124e3b18f0ce6f8a1f9a36b168f",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2026/04/12/be-crazy-vs-get-crazy/": {
-    "hash": "d3b07a15e4fc2a6b626905c5c8c262ec3f4cf0be76eb6c4b4660fa91e91f0cb6",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "3ea1aed195da4aab17fb2ede676adf21aff0f6741c0e0c03f75ea6bf75844109",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2026/07/19/the-biggest-tech-company/": {
-    "hash": "583bfb63f59180eb32257367591dc936affa52e40c45e6434ddb1c7d66369b5e",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "8b8b0764011cfe84e87a95e1f88c6753506c42fa964bc30c8e84e0dc401d0d59",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/2026/08/14/tech-or-teach/": {
-    "hash": "e49f4975231d1c857e57b96048e8f4be48cad02f8bdc37a4b6af40dfa68977a2",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "4ecb2201f49261d4edace7e79cf1de2860bf634e53de9df2eaf28bbc4151a3a3",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/agency/": {
-    "hash": "1ca26e83c733ee85543be75533c0e686c50a3008ab0880bf76f7dfbdbd18ea08",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "7d099f270c864be88835b32d38a5e4c1b98aaca456df01f02c701dada135a929",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/contact/": {
-    "hash": "798f504374bb9e7b6ed627bd0784975f07d5d7f933966538269d6a7f175125e6",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "3c9bc6a83e31e37c1d8f585a6192a136b733903038596bdfee193b93c077b6e5",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/legal-notice/": {
-    "hash": "f776b70d79a447c518e60be0d269bf0578cadfaaafb83f3151b65347b1f6f223",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "9313e736376faf2f42c243deab7f7c46d162411995face519b9fa7cea546cf10",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/privacy/": {
-    "hash": "924f441205fff10d0655c8f8d024d3711774aebc1d21f036bfc4a32d30d653df",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "46777bba593a3e5748bcde0ec6ceccb8e6b636d3bf27d677844be250c6f73fcd",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/projects/": {
-    "hash": "f86d577d236d723f2925bde95028239898ed7c600d599ea4443a3f5e4f002776",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "d006f6b9eb0bac0c05f52773a2d0a085009d7827f6468c937af1c858e05eb885",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/answers/questions/": {
-    "hash": "17dff774eab73281cb27deea84e2cde0e7f6902ab1b908f48651b2d07167e1ba",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "6ec291ffaad2ce4ec2adb94c92d6193ddc66c040321b5be87ef7999868b696c4",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.3close.de/privacy-policy/": {
-    "hash": "924f441205fff10d0655c8f8d024d3711774aebc1d21f036bfc4a32d30d653df",
-    "last_changed": "2026-11-19T04:15:30+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "hash": "46777bba593a3e5748bcde0ec6ceccb8e6b636d3bf27d677844be250c6f73fcd",
+    "last_changed": "2026-12-01T16:38:23+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.3close.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/": {
     "hash": "16b54aad8b95d23d80ef6b99d88b4fb6d428b4dc7ad6ed3e15872fdd68833ba1",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/alltag/": {
     "hash": "eb35b0ea344e784268d73d0f070f1a7f2a9484964ec12a74e9b22584e335f0ba",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/cookies/": {
     "hash": "7ccaa47e721c4d05c40d53fa5f5ac1fad28ce6ac579c43e67f970ae21b432707",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/datenschutzerklaerung/": {
     "hash": "858b2a94cc9ac7ba7d3e5eb13e635a2ef42c7dd38c249e0fbae9ae1d3c662d79",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/details/": {
     "hash": "7677676a9ffb37ed1a70fe74f7af15a115bd8c095cf33395fcd49f5821a17bfe",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/farben/": {
     "hash": "27cbc2488ef11948244b5e86c061a917ae3b704b7f7c7b8e289a0ebf67e6cd74",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/gedanken/": {
     "hash": "88d491be492177a91596d24d58073e6990f1a6753cf882b42dcf0ff3fc88cee3",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/impressum/": {
     "hash": "82b0f410d7f2c8c6775801f8ea96b11732dc9452da8940876f3d3d440bd7e1d4",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/linien-und-flaechen/": {
     "hash": "5385f14a50586ca6e740aa86ba2d9b26855864502cb9915d05f6312d108f68b6",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/verwandlungen/": {
     "hash": "03c68da8a7476cb58d97b3b37d8360311db62b83b6754b5634c3c773694d1d7c",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   },
   "https://www.ideetrifftfarbe.de/vita/": {
     "hash": "ea0a8a57ae429762a394d19eeaedb3c4d856a71a60037fcc156108d1c883bff8",
     "last_changed": "2026-11-28T03:05:21+00:00",
-    "last_checked": "2026-12-01T03:07:14+00:00",
+    "last_checked": "2026-12-01T16:38:23+00:00",
     "sitemap": "https://www.ideetrifftfarbe.de/sitemap.xml"
   }
 }
