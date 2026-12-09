@@ -1,0 +1,6 @@
+--- vorher
++++ nachher
+@@ -584,2 +584,3 @@
+ </body>
+ </html>
++<!-- WP Fastest Cache file was created in 0.896 seconds, on 9. December 2026 @ 20:27 -->
