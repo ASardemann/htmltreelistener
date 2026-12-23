@@ -1,0 +1,13 @@
+--- vorher
++++ nachher
+@@ -105,4 +105,5 @@
+ }
+ }
++.modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-prev, .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-next { inset: 50% auto auto; transform: translateY(-50%); background: rgba(70, 70, 73, 0.65); }
+ </style>
+ </head>
+@@ -653,3 +654,3 @@
+ </body>
+ </html>
+-<!-- WP Fastest Cache file was created in 0.349 seconds, on 21. December 2026 @ 22:26 -->
++<!-- WP Fastest Cache file was created in 4.144 seconds, on 23. December 2026 @ 10:07 -->
