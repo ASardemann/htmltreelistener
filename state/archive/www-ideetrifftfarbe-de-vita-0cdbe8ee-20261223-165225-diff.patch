@@ -1,0 +1,43 @@
+--- vorher
++++ nachher
+@@ -111,5 +111,5 @@
+ @media screen and (max-width: 767px) {.modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-prev, .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-next {animation: modulaArrowFadeOut 0.5s ease 3s forwards;}@keyframes modulaArrowFadeOut {to {opacity: 0;visibility: hidden;}}}
+ </style>
+-<link href="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/css/front.css?ver=3.0.25" id="modula-css" media="all" rel="stylesheet"/>
++<link href="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/css/front.css?ver=3.0.26" id="modula-css" media="all" rel="stylesheet"/>
+ </head>
+ <body class="wp-singular page-template-default page page-id-379 wp-theme-hitchcock post single show-preview-titles modula-best-grid-gallery" data-cmplz="1">
+@@ -451,7 +451,7 @@
+ <script defer="" id="cmplz-cookiebanner-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1797877951">
+ </script>
+-<script id="modula-isotope-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/isotope.min.js?ver=3.0.25">
+-</script>
+-<script id="modula-isotope-packery-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/isotope-packery.min.js?ver=3.0.25">
++<script id="modula-isotope-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/isotope.min.js?ver=3.0.26">
++</script>
++<script id="modula-isotope-packery-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/isotope-packery.min.js?ver=3.0.26">
+ </script>
+ <script id="modula-dompurify-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/purify.min.js?ver=3.5.1">
+@@ -483,7 +483,7 @@
+ //# sourceURL=modulaFancybox-js-before
+ </script>
+-<script id="modulaFancybox-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/modula-lightbox-classic.min.js?ver=3.0.25">
+-</script>
+-<script id="modula-fancybox-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/modula-lightbox.min.js?ver=3.0.25">
++<script id="modulaFancybox-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/modula-lightbox-classic.min.js?ver=3.0.26">
++</script>
++<script id="modula-fancybox-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/modula-lightbox.min.js?ver=3.0.26">
+ </script>
+ <script id="modula-js-before">
+@@ -491,5 +491,5 @@
+ //# sourceURL=modula-js-before
+ </script>
+-<script id="modula-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/jquery-modula.min.js?ver=3.0.25">
++<script id="modula-js" src="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/js/front/jquery-modula.min.js?ver=3.0.26">
+ </script>
+ <script id="wp-emoji-settings" type="application/json">
+@@ -503,3 +503,3 @@
+ </body>
+ </html>
+-<!-- WP Fastest Cache file was created in 0.755 seconds, on 23. December 2026 @ 10:27 -->
++<!-- WP Fastest Cache file was created in 0.464 seconds, on 23. December 2026 @ 17:51 -->
