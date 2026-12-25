@@ -35,11 +35,19 @@ jobs:
           # Site 1
           SITEMAP_URL: ${{ vars.SITEMAP_URL }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
-          # Site 2 (optional – weitere Sites analog mit _3, _4, ...)
+          # Site 2 (optional)
           SITEMAP_URL_2: ${{ vars.SITEMAP_URL_2 }}
           IGNORE_SELECTORS_2: ${{ vars.IGNORE_SELECTORS_2 }}
           SLACK_WEBHOOK_URL_2: ${{ secrets.SLACK_WEBHOOK_URL_2 }}
           MAIL_TO_2: ${{ secrets.MAIL_TO_2 }}
+          # Site 3 (optional): einzelne Seite statt Sitemap – nur PAGE_URL_3 ist nötig.
+          # Ohne eigenen Webhook geht die Meldung an den Slack-Kanal von Site 1.
+          PAGE_URL_3: ${{ vars.PAGE_URL_3 }}
+          IGNORE_SELECTORS_3: ${{ vars.IGNORE_SELECTORS_3 }}
+          SLACK_WEBHOOK_URL_3: ${{ secrets.SLACK_WEBHOOK_URL_3 || secrets.SLACK_WEBHOOK_URL }}
+          MAIL_TO_3: ${{ secrets.MAIL_TO_3 }}
+          # Weitere Slots analog mit _4, _5, ... – jeweils SITEMAP_URL_n oder PAGE_URL_n.
+          # Die Slots müssen lückenlos belegt sein: Ein leerer Slot beendet die Liste.
           # Mail (gemeinsam)
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}

@@ -1,4 +1,4 @@
-"""Überwacht alle Seiten einer oder mehrerer Sitemaps auf Änderungen im HTML-Quellcode."""
+"""Überwacht alle Seiten einer oder mehrerer Sitemaps sowie einzelne Seiten auf Änderungen im HTML-Quellcode."""
 
 from __future__ import annotations
 
@@ -57,7 +57,9 @@ sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 @dataclass
 class Site:
+    # Sitemap-URL; bei single_page die URL der einen zu prüfenden Seite.
     sitemap: str
+    single_page: bool = False
     slack_webhook: str | None = None
     mail_to: str | None = None
     # CSS-Selektoren für dynamische Bereiche, die vor dem Vergleich entfernt werden.
@@ -80,7 +82,10 @@ def split_selectors(value: str) -> list[str]:
 
 
 def load_sites() -> list[Site]:
-    """Liest SITEMAP_URL, SITEMAP_URL_2, SITEMAP_URL_3, ... samt zugehöriger Variablen."""
+    """Liest die Slots 1, 2, 3, ... (Suffix "", _2, _3, ...) samt zugehöriger Variablen.
+
+    Pro Slot entweder SITEMAP_URL (alle Seiten der Sitemap) oder PAGE_URL (nur genau diese Seite).
+    """
     # IGNORE_SELECTORS gilt für alle Sites; IGNORE_SELECTORS_n ergänzt sie für Site n.
     global_selectors = split_selectors(os.environ.get("IGNORE_SELECTORS", ""))
     sites: list[Site] = []
@@ -88,12 +93,16 @@ def load_sites() -> list[Site]:
     while True:
         suffix = "" if n == 1 else f"_{n}"
         sitemap = os.environ.get(f"SITEMAP_URL{suffix}", "").strip()
-        if not sitemap:
+        page = os.environ.get(f"PAGE_URL{suffix}", "").strip()
+        if not (sitemap or page):
             break
+        if sitemap and page:
+            print(f"PAGE_URL{suffix} wird ignoriert, weil SITEMAP_URL{suffix} gesetzt ist", file=sys.stderr)
         extra = split_selectors(os.environ.get(f"IGNORE_SELECTORS{suffix}", "")) if suffix else []
         sites.append(
             Site(
-                sitemap=sitemap,
+                sitemap=sitemap or page,
+                single_page=not sitemap,
                 slack_webhook=os.environ.get(f"SLACK_WEBHOOK_URL{suffix}") or None,
                 mail_to=os.environ.get(f"MAIL_TO{suffix}") or os.environ.get("MAIL_TO") or None,
                 ignore_selectors=global_selectors + [s for s in extra if s not in global_selectors],
@@ -262,6 +271,12 @@ def build_report(sitemap_url: str, changed: list[str], added: list[str], removed
     return "\n".join(lines).rstrip() + "\n"
 
 
+def build_error_text(errors: dict[str, str]) -> str:
+    if not errors:
+        return ""
+    return f"\nFehler beim Abruf ({len(errors)}):\n" + "\n".join(f"  - {u}: {m}" for u, m in sorted(errors.items())) + "\n"
+
+
 def build_diff_text(changes: dict[str, Change]) -> str:
     if not changes:
         return ""
@@ -385,13 +400,17 @@ def process_site(site: Site, state: dict, now: datetime) -> int:
     print(f"\n### {site.sitemap}")
     first_run = not any(entry.get("sitemap") == site.sitemap for entry in state.values())
 
-    try:
-        urls = sorted(set(sitemap_urls(site.sitemap)))
-    except Exception as exc:  # noqa: BLE001
-        print(f"Sitemap konnte nicht gelesen werden: {exc}", file=sys.stderr)
-        text = f"Sitemap {site.sitemap} konnte nicht gelesen werden: {exc}\n"
-        return notify(site, "[Website-Monitor] Fehler beim Lesen der Sitemap", text, text)
-    print(f"{len(urls)} URLs aus Sitemap gelesen")
+    if site.single_page:
+        urls = [site.sitemap]
+        print("Einzelne Seite (keine Sitemap)")
+    else:
+        try:
+            urls = sorted(set(sitemap_urls(site.sitemap)))
+        except Exception as exc:  # noqa: BLE001
+            print(f"Sitemap konnte nicht gelesen werden: {exc}", file=sys.stderr)
+            text = f"Sitemap {site.sitemap} konnte nicht gelesen werden: {exc}\n"
+            return notify(site, "[Website-Monitor] Fehler beim Lesen der Sitemap", text, text)
+        print(f"{len(urls)} URLs aus Sitemap gelesen")
 
     results: dict[str, str] = {}
     changes: dict[str, Change] = {}
@@ -448,7 +467,9 @@ def process_site(site: Site, state: dict, now: datetime) -> int:
         print("Erster Lauf – Basiszustand gespeichert")
         if not ALWAYS_NOTIFY:
             return 0
-        text = f"Website-Monitor eingerichtet für {site.sitemap}: {len(urls)} Seiten als Basiszustand gespeichert.\n"
+        # Ohne Fehlerliste würde eine nicht abrufbare Einzelseite bei jedem Lauf als "eingerichtet" gemeldet.
+        text = f"Website-Monitor eingerichtet für {site.sitemap}: {len(results)} Seiten als Basiszustand gespeichert.\n"
+        text += build_error_text(errors)
         return notify(site, "[Website-Monitor] Eingerichtet", text, text)
 
     if not (changed or added or removed):
@@ -456,8 +477,7 @@ def process_site(site: Site, state: dict, now: datetime) -> int:
         if not ALWAYS_NOTIFY:
             return 0
         text = f"Keine Änderungen auf {site.sitemap} ({len(results)} Seiten geprüft).\n"
-        if errors:
-            text += f"\nFehler beim Abruf ({len(errors)}):\n" + "\n".join(f"  - {u}: {m}" for u, m in sorted(errors.items())) + "\n"
+        text += build_error_text(errors)
         return notify(site, "[Website-Monitor] Keine Änderungen", text, text)
 
     report = build_report(site.sitemap, changed, added, removed, errors, recent)
@@ -472,7 +492,7 @@ def process_site(site: Site, state: dict, now: datetime) -> int:
 def main() -> int:
     sites = load_sites()
     if not sites:
-        print("SITEMAP_URL ist nicht gesetzt", file=sys.stderr)
+        print("Weder SITEMAP_URL noch PAGE_URL ist gesetzt", file=sys.stderr)
         return 2
 
     state = load_state()
