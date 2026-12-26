@@ -1,0 +1,14 @@
+--- vorher
++++ nachher
+@@ -109,5 +109,5 @@
+ }
+ .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-prev, .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-next { inset: 50% auto auto; transform: translateY(-50%); background: rgba(70, 70, 73, 0.65); }
+-@media screen and (max-width: 767px) {.modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-prev, .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-next {animation: modulaArrowFadeOut 0.5s ease 3s forwards;}@keyframes modulaArrowFadeOut {to {opacity: 0;visibility: hidden;}}}
++@media screen and (max-width: 767px) {.modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-prev, .modula-best-grid-gallery .is-horizontal .modula-lightbox__button.is-arrow.is-next {display: none}}
+ </style>
+ <link href="https://www.ideetrifftfarbe.de/wp-content/plugins/modula-best-grid-gallery/assets/css/front.css?ver=3.0.27" id="modula-css" media="all" rel="stylesheet"/>
+@@ -579,3 +579,3 @@
+ </body>
+ </html>
+-<!-- WP Fastest Cache file was created in 0.377 seconds, on 25. December 2026 @ 15:27 -->
++<!-- WP Fastest Cache file was created in 0.419 seconds, on 26. December 2026 @ 16:45 -->
