@@ -1,0 +1,16 @@
+--- vorher
++++ nachher
+@@ -1620,5 +1620,5 @@
+ </h2>
+ <h2 class="wp-block-heading has-small-font-size" style="font-style:normal;font-weight:100;text-transform:lowercase">
+-<a data-id="#header" data-type="internal" href=".">© 2026</a>
++<a data-id="./" data-type="link" href="./">© 2027</a>
+ </h2>
+ </div>
+@@ -1696,5 +1696,5 @@
+ </h2>
+ <h2 class="wp-block-heading has-small-font-size" style="font-style:normal;font-weight:100;text-transform:lowercase">
+-<a data-id="#header" data-type="internal" href=".">© 2026</a>
++<a data-id="./" data-type="link" href="./">© 2027</a>
+ </h2>
+ </div>
