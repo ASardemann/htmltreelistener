@@ -1,0 +1,14 @@
+--- vorher
++++ nachher
+@@ -627,5 +627,5 @@
+ <!-- #site-content -->
+ <div class="credits section-inner">
+-<p>© 2026 <a href="https://www.ideetrifftfarbe.de">Marianne Sardemann</a>
++<p>© 2027 <a href="https://www.ideetrifftfarbe.de">Marianne Sardemann</a>
+ </p>
+ </div>
+@@ -655,3 +655,3 @@
+ </body>
+ </html>
+-<!-- WP Fastest Cache file was created in 0.475 seconds, on 26. December 2026 @ 16:45 -->
++<!-- WP Fastest Cache file was created in 0.549 seconds, on 1. January 2027 @ 14:09 -->
